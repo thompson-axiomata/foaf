@@ -1,3 +1,21 @@
+## FOAF (Friend of a Friend) · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#foaf-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/foaf/) · [Publisher resource](https://xmlns.com/foaf/spec/)
+
+Trace a person to a document they made. Keep the person distinct from the page describing them.
+
+```mermaid
+flowchart LR
+    A["Researcher"] -->|"knows"| B["Colleague"]
+    B -->|"made"| C["Document"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [foaf/foaf](https://github.com/foaf/foaf) at [`24f1fd0766`](https://github.com/foaf/foaf/commit/24f1fd07665cbd20af7ebafe044e025bb22a4a65). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # foaf
 
 These files are currently a (problematic but indicative) 2015 reflection of the main FOAF project Subversion repository into Github.
