@@ -1,6 +1,8 @@
 ## FOAF (Friend of a Friend) · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#foaf-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/foaf/) · [Publisher resource](https://xmlns.com/foaf/spec/)
+[Explore FOAF in WebVOWL](https://webvowl.thompsonaxiomata.com/#foaf-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#foaf-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/foaf/) · [Publisher resource](https://xmlns.com/foaf/spec/)
+
+0.99 · 2014-01-14 · FOAF Project. RDF vocabulary linked by the FOAF specification. [Publisher source](https://xmlns.com/foaf/spec/index.rdf)
 
 Trace a person to a document they made. Keep the person distinct from the page describing them.
 
