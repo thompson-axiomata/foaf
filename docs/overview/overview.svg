@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 858" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">FOAF architecture</title>
+<desc id="d">Agents: Person, Organization, Group, Agent; Work: Document, Image, Project; Accounts: Online account</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">FOAF</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">People, groups and the documents they make</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">12 classes · 51 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Agents</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Who</text>
+<rect x="24" y="384.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="384.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="418.0" font-size="18" fill="#23617a" font-weight="700">Work</text>
+<text x="46.0" y="441.0" font-size="13" fill="#4c5d69" font-weight="400">What they make and do</text>
+<rect x="24" y="592.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="592.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="626.0" font-size="18" fill="#008881" font-weight="700">Accounts</text>
+<text x="46.0" y="649.0" font-size="13" fill="#4c5d69" font-weight="400">Where they are online</text>
+<path d="M1139.0 308.0L1139.0 363.0Q1139.0 372.0 1130.0 372.0L854.0 372.0Q845.0 372.0 845.0 363.0L845.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1541.0 308.0L1541.0 363.0Q1541.0 372.0 1532.0 372.0L854.0 372.0Q845.0 372.0 845.0 363.0L845.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M443.0 308.0L443.0 363.0Q443.0 372.0 452.0 372.0L836.0 372.0Q845.0 372.0 845.0 363.0L845.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1175.0 308.0L1175.0 331.0Q1175.0 340.0 1166.0 340.0L1027.0 340.0Q1018.0 340.0 1018.0 349.0L1018.0 404.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 308.0L1175.0 331.0Q1175.0 340.0 1166.0 340.0L1027.0 340.0Q1018.0 340.0 1018.0 349.0L1018.0 404.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1211.0 308.0L1211.0 331.0Q1211.0 340.0 1220.0 340.0L1357.0 340.0Q1366.0 340.0 1366.0 349.0L1366.0 404.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1211.0 308.0L1211.0 331.0Q1211.0 340.0 1220.0 340.0L1357.0 340.0Q1366.0 340.0 1366.0 349.0L1366.0 404.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M773.0 308.0L773.0 331.0Q773.0 340.0 782.0 340.0L973.0 340.0Q982.0 340.0 982.0 349.0L982.0 404.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M773.0 308.0L773.0 331.0Q773.0 340.0 782.0 340.0L973.0 340.0Q982.0 340.0 982.0 349.0L982.0 404.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M809.0 308.0L809.0 539.0Q809.0 548.0 818.0 548.0L973.0 548.0Q982.0 548.0 982.0 557.0L982.0 612.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M809.0 308.0L809.0 539.0Q809.0 548.0 818.0 548.0L973.0 548.0Q982.0 548.0 982.0 557.0L982.0 612.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1018.0 612.0L1018.0 589.0Q1018.0 580.0 1009.0 580.0L1001.0 580.0Q992.0 580.0 992.0 571.0L992.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1018.0 612.0L1018.0 589.0Q1018.0 580.0 1009.0 580.0L1001.0 580.0Q992.0 580.0 992.0 571.0L992.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1047.1" y="329.0" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1096.5" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">publications</text>
+<rect x="1270.2" y="329.0" width="36.7" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1288.5" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">img</text>
+<rect x="848.8" y="329.0" width="57.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="877.5" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">weblog</text>
+<rect x="863.4" y="537.0" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="895.5" y="552.5" font-size="13" fill="#8a4315" text-anchor="middle">account</text>
+<rect x="921.1" y="569.0" width="167.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1005.0" y="584.5" font-size="13" fill="#8a4315" text-anchor="middle">accountServiceHomepage</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Person</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >Surname</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >current project</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >first name</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Organization</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Group</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >member</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >membership class</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Agent</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >AIM chat ID</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >ICQ chat ID</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >MSN chat ID</text>
+<rect x="874.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Document</text>
+<text x="1098.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">2</text>
+<text x="886.0" y="458.0" font-size="13.5" fill="#19242d" >Personal Profile Document</text>
+<rect x="1240.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Image</text>
+<text x="1464.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<text x="1252.0" y="458.0" font-size="13.5" fill="#19242d" >depicts</text>
+<text x="1252.0" y="479.0" font-size="13.5" fill="#19242d" >thumbnail</text>
+<rect x="508.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Project</text>
+<text x="732.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1</text>
+<rect x="874.0" y="612.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M874.0 622.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="886.0" y="635.0" font-size="15" fill="#fff" font-weight="700">Online account</text>
+<text x="1098.0" y="635.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4</text>
+<text x="886.0" y="666.0" font-size="13.5" fill="#19242d" >Online Chat Account</text>
+<text x="886.0" y="687.0" font-size="13.5" fill="#19242d" >Online Gaming Account</text>
+<text x="886.0" y="708.0" font-size="13.5" fill="#19242d" >Online E-commerce Account</text>
+<text x="46.0" y="782.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 778.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="782.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 778.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="782.0" font-size="13" fill="#4c5d69" >core relationships</text>
+<text x="482.0" y="782.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 802.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="830.0" font-size="13" fill="#4c5d69" >Source: FOAF vocabulary, repository copy</text>
+</svg>
