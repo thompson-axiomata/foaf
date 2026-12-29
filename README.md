@@ -4,6 +4,16 @@
 
 0.99 · 2014-01-14 · FOAF Project. RDF vocabulary linked by the FOAF specification. [Publisher source](https://xmlns.com/foaf/spec/index.rdf)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/foaf/"><img src="https://raw.githubusercontent.com/thompson-axiomata/foaf/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of FOAF (Friend of a Friend), vocabulary"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/foaf/) · 12 classes, 51 properties |
+| **Persistent IRI** | <http://xmlns.com/foaf/0.1/> (publisher namespace) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/foaf> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/foaf/> |
+| **License** | [CC BY 1.0 (specification)](https://xmlns.com/foaf/spec/) |
+
 Trace a person to a document they made. Keep the person distinct from the page describing them.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [foaf/foaf](https://github.com/foaf/foaf) at [`24f1fd0766`](https://github.com/foaf/foaf/commit/24f1fd07665cbd20af7ebafe044e025bb22a4a65). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/foaf/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=foaf">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=foaf">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=foaf">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=foaf">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=foaf">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=foaf">Book a call</a></p>
 
 ---
 
