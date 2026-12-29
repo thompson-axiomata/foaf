@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [foaf/foaf](https://github.com/foaf/foaf) at [`24f1fd0766`](https://github.com/foaf/foaf/commit/24f1fd07665cbd20af7ebafe044e025bb22a4a65). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [foaf/foaf](https://github.com/foaf/foaf) at [`24f1fd0766`](https://github.com/foaf/foaf/commit/24f1fd07665cbd20af7ebafe044e025bb22a4a65). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
