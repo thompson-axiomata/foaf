@@ -1,8 +1,12 @@
-## FOAF (Friend of a Friend) · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> FOAF (Friend of a Friend) · Independent study guide
 
 [Explore FOAF in WebVOWL](https://webvowl.thompsonaxiomata.com/#foaf-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#foaf-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/foaf/) · [Publisher resource](https://xmlns.com/foaf/spec/)
 
 0.99 · 2014-01-14 · FOAF Project. RDF vocabulary linked by the FOAF specification. [Publisher source](https://xmlns.com/foaf/spec/index.rdf)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="FOAF architecture: agents, work, accounts"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/foaf/"><img src="https://raw.githubusercontent.com/thompson-axiomata/foaf/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of FOAF (Friend of a Friend), vocabulary"></a></p>
 
